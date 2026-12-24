@@ -1,0 +1,14 @@
+schema_version = "1.0.0"
+id = "phonecam"
+version = "0.1.0"
+name = "PhoneCam"
+tagline = "Animate the scene camera with an Android phone"
+maintainer = "PhoneCam"
+type = "add-on"
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["Animation", "Camera"]
+
+[permissions]
+network = "Receive camera motion from the phone on your local network"
+files = "Write a temporary preview image"
